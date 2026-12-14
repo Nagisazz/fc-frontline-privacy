@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="《方寸前线》隐私政策，说明本地游戏记录、TapTap 平台服务与信息管理方式。">
+  <meta name="description" content="《方寸前线》隐私政策，说明本地游戏记录与 TapTap 平台基础服务说明。">
   <title>《方寸前线》隐私政策</title>
   <style>
     :root {
@@ -35,19 +35,10 @@
       outline-offset: 4px;
       border-radius: 2px;
     }
-    .skip-link {
-      position: absolute;
-      top: -5rem;
-      left: 1rem;
-      padding: 0.5rem 1rem;
-      background: var(--paper);
-      z-index: 1;
-    }
-    .skip-link:focus { top: 1rem; }
     .page {
-      width: min(100% - 2rem, 54rem);
+      width: min(100% - 2rem, 48rem);
       margin: 2rem auto;
-      padding: clamp(1.25rem, 5vw, 3.5rem);
+      padding: clamp(1.25rem, 5vw, 3rem);
       background: var(--paper);
       border: 1px solid var(--line);
       border-radius: 1rem;
@@ -62,13 +53,13 @@
     }
     h1 {
       margin: 0;
-      font-size: clamp(1.9rem, 5vw, 2.7rem);
+      font-size: clamp(1.75rem, 5vw, 2.4rem);
       line-height: 1.35;
-      letter-spacing: -0.03em;
+      letter-spacing: -0.02em;
     }
     .status {
       display: inline-block;
-      margin-top: 1rem;
+      margin-top: 0.85rem;
       padding: 0.2rem 0.7rem;
       color: var(--accent);
       background: #e8f3f3;
@@ -78,45 +69,26 @@
     }
     .metadata {
       display: grid;
-      grid-template-columns: 7.5rem minmax(0, 1fr);
+      grid-template-columns: 6.5rem minmax(0, 1fr);
       gap: 0.35rem 1rem;
-      margin: 1.5rem 0 0;
+      margin: 1.25rem 0 0;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--line);
       font-size: 0.9375rem;
     }
     .metadata dt { color: var(--muted); }
     .metadata dd { margin: 0; }
-    .draft-note {
-      margin-top: 1.5rem;
-      padding: 0.85rem 1rem;
-      color: var(--muted);
-      background: #f6f8f8;
-      border-left: 3px solid #b7cacc;
-      font-size: 0.875rem;
-    }
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem 1.2rem;
-      margin: 1.75rem 0;
-      padding: 1.2rem 0;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      font-size: 0.875rem;
-    }
-    nav a { padding: 0.25rem 0; }
-    .introduction { color: var(--muted); }
-    section { margin-top: 2.2rem; }
+    .introduction { margin-top: 1.5rem; color: var(--muted); }
+    section { margin-top: 1.8rem; }
     h2 {
-      margin: 0 0 0.9rem;
-      font-size: 1.2rem;
+      margin: 0 0 0.7rem;
+      font-size: 1.15rem;
       line-height: 1.5;
-      letter-spacing: -0.01em;
     }
     .number { color: var(--accent); }
-    p { margin: 0 0 1rem; }
-    strong { font-weight: 650; }
+    p { margin: 0 0 0.85rem; }
     footer {
-      margin-top: 2.5rem;
+      margin-top: 2rem;
       padding-top: 1.2rem;
       border-top: 1px solid var(--line);
       color: var(--muted);
@@ -125,85 +97,40 @@
     footer p { margin: 0; }
     @media (max-width: 480px) {
       .page { width: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
-      .metadata { grid-template-columns: 6.8rem minmax(0, 1fr); gap: 0.5rem 0.5rem; }
-      nav { gap: 0.3rem 1rem; }
-    }
-    @media print {
-      body { background: white; }
-      .page { width: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
-      nav, .skip-link { display: none; }
-      h2 { break-after: avoid; }
-      p { orphans: 3; widows: 3; }
+      .metadata { grid-template-columns: 5.8rem minmax(0, 1fr); gap: 0.45rem 0.5rem; }
     }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#policy-content">跳到政策正文</a>
   <main class="page">
     <header>
       <p class="brand">方寸前线</p>
       <h1>隐私政策</h1>
       <span class="status">现行有效</span>
       <dl class="metadata">
-        <dt>运营者</dt><dd>朱晟喆</dd>
+        <dt>开发者</dt><dd>渚汐（《方寸前线》个人开发者）</dd>
         <dt>联系邮箱</dt><dd><a href="mailto:597306107@qq.com">597306107@qq.com</a></dd>
         <dt>更新日期</dt><dd><time datetime="2026-12-14">2026-12-14</time></dd>
-        <dt>生效日期</dt><dd><time datetime="2026-12-14">2026-12-14</time></dd>
         <dt>政策地址</dt><dd><a href="https://nagisazz.github.io/fc-frontline-privacy/">https://nagisazz.github.io/fc-frontline-privacy/</a></dd>
       </dl>
     </header>
-    <nav aria-label="政策目录">
-      <a href="#section-1">我们处理哪些信息</a>
-      <a href="#section-2">TapTap 平台服务</a>
-      <a href="#section-3">本地记录如何保存和清理</a>
-      <a href="#section-4">您的选择与权利</a>
-      <a href="#section-5">未成年人保护</a>
-      <a href="#section-6">政策更新与联系</a>
-    </nav>
     <article id="policy-content" aria-label="隐私政策正文">
-        <p class="introduction">《方寸前线》由朱晟喆运营，以下称“我们”。本政策说明游戏中的信息处理方式，以及您管理相关信息的途径。游戏运行所依托的 TapTap 平台另有其隐私政策。</p>
-      <section id="section-1" aria-labelledby="heading-1">
-        <h2 id="heading-1"><span class="number">1.</span> 我们处理哪些信息</h2>
-        <p><strong>游戏进度与设置。</strong> 为了让您继续游玩，游戏会在当前设备保存战局、关卡解锁、通关记录、保存时间，以及音量、动画等偏好，并保存用于异常恢复的副本。这些记录没有上传至开发者自有服务器，不提供云端同步。</p>
-        <p><strong>平台登录状态。</strong> 为适配 TapTap 运行环境，游戏会检查平台登录状态，必要时接收平台提供的临时登录凭证。游戏只判断接口是否成功，在本次运行中保留成功、失败或超时等状态；不保存凭证本身，不将其写入日志或发送到开发者服务器。游戏没有建立独立的游戏账号，也没有读取您的 TapTap 头像、昵称或手机号。</p>
-        <p><strong>运行适配信息。</strong> 游戏的引擎适配层会读取平台提供的屏幕尺寸、设备与系统及小游戏运行环境信息，用于画面、横屏和触控适配。这些信息在游戏运行期间使用，当前没有发送至开发者自有服务器。</p>
-        <p><strong>您主动提供的反馈。</strong> 当您通过邮箱联系我们时，我们会收到发件邮箱、问题描述及您主动附带的材料，用于答复问题或处理隐私请求。这些信息仅在处理请求及必要的后续核实期间保留，依法需要继续保留的除外。</p>
+      <p class="introduction">《方寸前线》由个人开发者“渚汐”（以下称“我们”）提供。本游戏为免费纯单机小游戏，不设内购与广告。本政策简要说明游戏运行与数据存储方式。</p>
+      <section>
+        <h2><span class="number">1.</span> 本地存储与信息处理</h2>
+        <p>本游戏仅在您的设备本地保存战局存档、关卡通关记录及音量偏好，不会将游戏数据上传至开发者服务器。我们不建立独立游戏账号，也不会主动收集或读取您的手机号、位置、相册、通讯录等敏感个人信息。</p>
       </section>
-      <section id="section-2" aria-labelledby="heading-2">
-        <h2 id="heading-2"><span class="number">2.</span> TapTap 平台服务</h2>
-        <p>本游戏通过 TapTap 小游戏平台运行，并使用平台的登录相关服务。平台服务由<strong>易玩（上海）网络科技有限公司</strong>提供。</p>
-        <p>TapTap 会依据您使用的功能、授权及适用规则，处理平台账号与登录、设备和网络、运行及安全相关信息。实名认证、未成年人防沉迷等平台服务的信息处理也由其相应规则说明。本地存档不代表 TapTap 平台不处理信息；平台处理的信息也不一定会提供给游戏运营者。</p>
-        <p>请查阅 <a href="https://www.taptap.cn/doc/privacy-policy/">TapTap 隐私政策</a>，了解平台的具体信息类型、用途、保存方式及行权渠道。本游戏不会通过上述登录接口上传您的本地战局存档。</p>
-        <p>当前游戏没有广告、内购或独立统计分析服务。今后如增加涉及信息处理的第三方服务，我们会更新服务名称、用途、处理信息类型及相应政策链接，并依法履行告知或授权要求。</p>
+      <section>
+        <h2><span class="number">2.</span> 平台服务与权限说明</h2>
+        <p>本游戏依托 TapTap 小游戏平台运行，涉及的基础登录状态校验、实名认证及未成年人防沉迷服务由 TapTap 平台（易玩（上海）网络科技有限公司）按 <a href="https://www.taptap.cn/doc/privacy-policy/">TapTap 隐私政策</a> 提供与管理。本游戏自身不调用相机、麦克风、定位等系统敏感权限，也未接入第三方广告或商业统计 SDK。</p>
       </section>
-      <section id="section-3" aria-labelledby="heading-3">
-        <h2 id="heading-3"><span class="number">3.</span> 本地记录如何保存和清理</h2>
-        <p>本地游戏记录保留在当前设备，并随游玩而更新。清理游戏相关本地数据、系统清理存储或更换设备，可能使进度与设置丢失。我们没有可供远程恢复的云端存档。</p>
-        <p>在已有槽位新建战局，会替换该槽位可继续的战局；通关记录、设置及恢复副本仍可能保留。如需完整清理相关记录，请通过 <a href="mailto:597306107@qq.com">597306107@qq.com</a> 联系我们，获取适用于您当前 TapTap 客户端或设备的清理指引。我们无法远程操作您设备上的本地存储。</p>
-        <p>游戏保留的恢复副本用于在异常情况下恢复有效进度。清理本地数据时，恢复副本也可能一并被删除。</p>
-      </section>
-      <section id="section-4" aria-labelledby="heading-4">
-        <h2 id="heading-4"><span class="number">4.</span> 您的选择与权利</h2>
-        <p>您可以在游戏中调整音量、动画等偏好，也可以通过 <a href="mailto:597306107@qq.com">597306107@qq.com</a> 提出查询、更正、删除、撤回同意或其他依法享有的个人信息权利请求。我们会核实与请求有关的必要信息，并依法及时处理及答复。</p>
-        <p>对本地游戏记录，我们可以提供操作指引；对您主动发送给我们的反馈材料，我们会处理相应查询或删除请求。我们不会要求您提供与请求无关的账号密码或身份证照片。</p>
-        <p>TapTap 账号信息、平台权限和授权，请通过 TapTap 客户端提供的功能及其隐私政策所列途径管理。我们无法代您注销 TapTap 账号。您拒绝非必要信息处理或撤回同意时，不会因此被限制与该处理无关的基础功能；依赖相应权限或平台服务的功能可能受到影响。</p>
-      </section>
-      <section id="section-5" aria-labelledby="heading-5">
-        <h2 id="heading-5"><span class="number">5.</span> 未成年人保护</h2>
-        <p>未成年人应在监护人的指导下阅读本政策并使用游戏；如涉及不满十四周岁未成年人的个人信息处理，我们将依法取得监护人同意并采取相应保护措施。</p>
-        <p>本游戏使用 TapTap 平台提供的实名认证及防沉迷服务，具体以平台实际提示和隐私政策为准。游戏自身没有收集身份证号码或人脸信息的入口。</p>
-      </section>
-      <section id="section-6" aria-labelledby="heading-6">
-        <h2 id="heading-6"><span class="number">6.</span> 政策更新与联系</h2>
-        <p>我们会根据游戏功能及实际信息处理方式更新本政策，并标明更新与生效日期。涉及处理目的、方式或信息类型等重大变化时，将依法告知并在需要时取得您的同意。</p>
-        <p>运营者：朱晟喆<br>
-        联系邮箱：<a href="mailto:597306107@qq.com">597306107@qq.com</a><br>
-        生效日期：2026-12-14<br>
-        政策地址：<a href="https://nagisazz.github.io/fc-frontline-privacy/">https://nagisazz.github.io/fc-frontline-privacy/</a></p>
+      <section>
+        <h2><span class="number">3.</span> 数据管理与联系我们</h2>
+        <p>您可随时通过清理设备缓存或 TapTap 客户端内的游戏数据来删除本地存档。如对本政策有任何疑问、建议或需要反馈问题，请通过邮箱 <a href="mailto:597306107@qq.com">597306107@qq.com</a> 与我们联系。</p>
       </section>
     </article>
     <footer>
-      <p>《方寸前线》 · 隐私政策更新于 2026-12-14</p>
+      <p>《方寸前线》 · 更新于 2026-12-14</p>
     </footer>
   </main>
 </body>
